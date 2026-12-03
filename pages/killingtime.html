@@ -3,37 +3,108 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Killing time - Wayward House Games</title>
+    <meta name="description" content="Browse and play games made by Wayward House Games.">
+    <title>Games | Wayward House Games</title>
+
     <link rel="stylesheet" href="../style.css">
     <script src="../script.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="site-title">
-            <h1>Wayward House Games</h1>
-        </div>
-        <div class="site-logo">
-            <img src="../assets/InitialLogo.jpg" alt="personal logo" class="logo-img">
-        </div>
-        <nav>
-            <a href="../index.html">Home</a> 
+
+    <header class="site-header">
+        <a href="../index.html" class="site-brand">
+            <span class="brand-logo">WH</span>
+            <span class="brand-text">
+                <span class="brand-name">Wayward House</span>
+                <span class="brand-subtitle">GAMES</span>
+            </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="../index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="gamedevprog.html">Game Dev Progress</a>
+            <a href="killingtime.html" aria-current="page">Games</a>
+            <a href="gamedevprog.html">Development</a>
         </nav>
+
+        <button class="theme-toggle" id="themeToggle"
+                type="button" aria-label="Toggle light and dark theme"
+                aria-pressed="false">
+            ☀
+        </button>
     </header>
+
     <main>
-        <div class="center-content">
-            <button id="colorButton">Click here to do a thing</button>
-            <h1>Games for killing time</h1>
+        <section class="hero">
+            <p class="section-label">The game collection</p>
+            <h1>Something to pass the time.</h1>
             <p>
-               Currently the only game that works is Snake.
+                A collection of games, experiments, and other things
+                made at Wayward House. Pick something and give it a try.
             </p>
-            <nav>
-                <a href ="games/snake.html">Snake</a>
-                <a href ="games/asteroid.html">Asteroid</a>
-            </nav>
-            <a href="../index.html">Back to Home</a>
-        </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>Available games</h2>
+                <p>Things you can play right now.</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="game-card">
+                    <h3>Snake</h3>
+                    <p>
+                        A familiar arcade classic. Eat, grow, and try not
+                        to run into yourself.
+                    </p>
+                    <span class="status-badge">Playable</span>
+                    <a href="games/snake.html" class="button">Play Snake</a>
+                </article>
+
+                <article class="game-card">
+                    <h3>Asteroid</h3>
+                    <p>
+                        A little space-based arcade experiment. More
+                        information coming as development progresses.
+                    </p>
+                    <span class="status-badge">Coming soon</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>More experiments</h2>
+                <p>Small projects that may eventually become full games.</p>
+            </div>
+
+            <div class="project-list">
+                <div>
+                    <h3>Pong</h3>
+                    <p>A simple take on the classic two-player arcade game.</p>
+                </div>
+
+                <div>
+                    <h3>Red Square</h3>
+                    <p>A small game experiment currently in development.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about-banner">
+            <h2>Curious about what's being made?</h2>
+            <p>
+                Follow the development process and see what's happening
+                behind the scenes.
+            </p>
+            <a href="gamedevprog.html" class="button">View development</a>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="currentYear"></span> Wayward House Games</p>
+        <p>Making things a little differently.</p>
+    </footer>
+
 </body>
 </html>
