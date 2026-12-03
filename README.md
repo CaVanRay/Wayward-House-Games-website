@@ -51,12 +51,12 @@ WaywardHouseGames/
 
 - pages/ – Secondary website pages.
 
-- games/ – Individual game pages.
+  - games/ – Individual game pages.
 
 - js/ – JavaScript source files.
 
-- main.js – Site-wide JavaScript functionality.
+  - main.js – Site-wide JavaScript functionality.
 
-- games/ – JavaScript dedicated to individual games.
+  - games/ – JavaScript dedicated to individual games.
 
 - README.md – Project overview and documentation.
