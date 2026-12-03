@@ -7,6 +7,7 @@ so far I've done some cool stuff, but it's time to make this more professional l
 ---
 ## Site Outline
 
+```
 WaywardHouseGames/
 │
 ├── index.html
@@ -36,3 +37,6 @@ WaywardHouseGames/
 │       └── pong.js
 │
 └── README.md
+```
+
+## Guide
