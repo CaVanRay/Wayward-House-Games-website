@@ -4,3 +4,28 @@ I'll be using this site to post online playable games I make, keep a devlog of t
 web development in general
 
 so far I've done some cool stuff, but it's time to make this more professional looking
+---
+## Site Outline
+
+WaywardHouseGames/
+│
+├── index.html
+├── style.css
+├── script.js
+│
+├── assets/
+│   ├── InitialLogo.jpg
+│   └── DerpDan.jpg
+│
+├── pages/
+│   ├── about.html
+│   ├── killingtime.html
+│   ├── gamedevprog.html
+│   │
+│   └── games/
+│       ├── snake.html
+│       ├── asteroid.html
+│       ├── pong.html
+│       └── redsquare.html
+│
+└── README.md
