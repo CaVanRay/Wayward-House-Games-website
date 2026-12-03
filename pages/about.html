@@ -3,44 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Wayward House Games</title>
+    <meta name="description" content="Learn more about Wayward House Games, an independent game development project.">
+    <title>About | Wayward House Games</title>
+
     <link rel="stylesheet" href="../style.css">
     <script src="../script.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="site-title">
-            <h1>Wayward House Games</h1>
-        </div>
-        <div class="site-logo">
-            <img src="../assets/InitialLogo.jpg" alt="personal logo" class="logo-img">
-        </div>
-        <nav>
+
+    <header class="site-header">
+        <a href="../index.html" class="site-brand">
+            <span class="brand-logo">WH</span>
+            <span class="brand-text">
+                <span class="brand-name">Wayward House</span>
+                <span class="brand-subtitle">GAMES</span>
+            </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
             <a href="../index.html">Home</a>
-            <a href="killingtime.html">Killing some time</a>
-            <a href="gamedevprog.html">Game Dev Progress</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="killingtime.html">Games</a>
+            <a href="gamedevprog.html">Development</a>
         </nav>
+
+        <button class="theme-toggle" id="themeToggle"
+                type="button" aria-label="Toggle light and dark theme"
+                aria-pressed="false">
+            ☀
+        </button>
     </header>
+
     <main>
-        <div class="center-content">
-            <button id="colorButton">Click here to do a thing</button>
-            <h1>About Wayward House Games</h1>
+        <section class="hero">
+            <p class="section-label">A little about us</p>
+            <h1>Welcome to the Wayward House.</h1>
             <p>
-                As of this time, Wayward House Games isn't really anything. Eventually though, It's <br>
-                the name I plan to use for publishing games. For now this website's only purpose is <br>
-                to be a place were I can practice web coding and easily access simple web games for <br>
-                killing time.<br>
-                However, If I want to add a game I have to write it, I can use an example but I'm not <br>
-                allowed to just copy & paste.
+                A small independent game development project built around
+                experimentation, creativity, and making things just because
+                they're interesting.
             </p>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>What is Wayward House?</h2>
+            </div>
+
             <p>
-                Next item to-do: add asteroid game to its own page. <br>
+                Wayward House Games is an independent game development
+                project focused on creating games, learning new things,
+                and exploring ideas that are worth bringing to life.
             </p>
+
             <p>
-                Eventually I need to set this place up with its own URL.
+                This is a place for projects of all sizes. Some might be
+                small arcade-style games, while others might grow into
+                something much more ambitious. The goal is to keep
+                experimenting, keep improving, and enjoy the process
+                along the way.
             </p>
-            <a href="../index.html">Back to Home</a> 
-        </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>Why the Wayward House?</h2>
+            </div>
+
+            <p>
+                Not everything needs to be perfectly straight, perfectly
+                planned, or perfectly conventional. Sometimes the most
+                interesting things come from taking a strange idea and
+                seeing where it leads.
+            </p>
+
+            <p>
+                Think of Wayward House as a little workshop for those
+                ideas. It might be a bit crooked, a little unconventional,
+                and occasionally held together with questionable amounts
+                of determination, but there's always something being made.
+            </p>
+        </section>
+
+        <section class="about-banner">
+            <h2>There's always room for one more project.</h2>
+            <p>
+                Take a look around, try a game, or follow along as new
+                projects take shape.
+            </p>
+            <a href="killingtime.html" class="button">Explore the games</a>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="currentYear"></span> Wayward House Games</p>
+        <p>Making things a little differently.</p>
+    </footer>
+
 </body>
 </html>
