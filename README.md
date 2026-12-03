@@ -28,4 +28,11 @@ WaywardHouseGames/
 │       ├── pong.html
 │       └── redsquare.html
 │
+├── js/
+│   ├── main.js
+│   └── games/
+│       ├── snake.js
+│       ├── asteroid.js
+│       └── pong.js
+│
 └── README.md
