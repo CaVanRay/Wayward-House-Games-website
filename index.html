@@ -3,34 +3,258 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - Wayward House Games</title>
+
+    <meta name="description" content="Wayward House Games - Independent game development, experiments, and browser games.">
+
+    <title>Wayward House Games</title>
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
-    <header>
-        <div class="site-title">
-            <h1>Wayward House Games</h1>
-        </div>
-        <div class="site-logo">
-            <img src="assets/InitialLogo.jpg" alt="personal logo" class="logo-img">
-        </div>
-        <nav>
+
+    <!-- ================================
+         HEADER
+    ================================= -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="site-brand">
+            <div class="brand-logo">WH</div>
+
+            <div class="brand-text">
+                <span class="brand-name">Wayward House</span>
+                <span class="brand-subtitle">GAMES</span>
+            </div>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
             <a href="pages/about.html">About</a>
-            <a href="pages/killingtime.html">Killing some time</a>
-            <a href="pages/gamedevprog.html">Game Dev Progress</a>
+            <a href="pages/killingtime.html">Games</a>
+            <a href="pages/gamedevprog.html">Development</a>
         </nav>
+
+        <button
+            id="themeToggle"
+            class="theme-toggle"
+            type="button"
+            aria-label="Switch color theme"
+            aria-pressed="false">
+            ☀
+        </button>
+
     </header>
+
+
+    <!-- ================================
+         MAIN CONTENT
+    ================================= -->
+
     <main>
-        <p>
-            This site is just a place to practice HTML, CSS, & Javascript. <br>
-            For now I'm just adding some simple webgames <br>
-        </p>
-        <p>
-            You can contact me for questions or suggestions at: cavanrt@gmail.com
-        </p>
-        <button id="colorButton">Click here to do a thing</button>
-        <img src="assets/DerpDan.jpg" alt="Have a Derpy Dan" class="responsive-img">
+
+        <!-- Welcome Section -->
+
+        <section class="hero">
+
+            <span class="eyebrow">INDEPENDENT GAME DEVELOPMENT</span>
+
+            <h1>Welcome to <span>Wayward House.</span></h1>
+
+            <p>
+                A little corner of the internet for games,
+                experiments, and things made just because.
+            </p>
+
+            <div class="hero-actions">
+                <a href="pages/killingtime.html" class="button button-primary">
+                    Explore Games
+                </a>
+
+                <a href="pages/about.html" class="button button-secondary">
+                    About the Project
+                </a>
+            </div>
+
+        </section>
+
+
+        <!-- Featured Games -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">TAKE A BREAK</span>
+                    <h2>Games & Experiments</h2>
+                </div>
+
+                <a href="pages/killingtime.html" class="text-link">
+                    View All Games →
+                </a>
+            </div>
+
+
+            <div class="card-grid">
+
+                <!-- Snake -->
+
+                <article class="game-card">
+
+                    <div class="game-image snake-image">
+                        <span class="game-placeholder">SNAKE</span>
+                    </div>
+
+                    <div class="game-card-content">
+
+                        <div class="card-title-row">
+                            <h3>Snake</h3>
+                            <span class="status status-available">
+                                Playable
+                            </span>
+                        </div>
+
+                        <p>
+                            A classic arcade game.
+                            Eat, grow, and try not to run into yourself.
+                        </p>
+
+                        <a href="pages/games/snake.html" class="text-link">
+                            Play Game →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Asteroid -->
+
+                <article class="game-card">
+
+                    <div class="game-image asteroid-image">
+                        <span class="game-placeholder">ASTEROID</span>
+                    </div>
+
+                    <div class="game-card-content">
+
+                        <div class="card-title-row">
+                            <h3>Asteroid</h3>
+                            <span class="status status-development">
+                                Coming Soon
+                            </span>
+                        </div>
+
+                        <p>
+                            Navigate an asteroid field and
+                            see how long you can survive.
+                        </p>
+
+                        <span class="text-muted">
+                            Currently in development
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Development Section -->
+
+        <section class="content-section">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">BEHIND THE SCENES</span>
+                    <h2>Current Projects</h2>
+                </div>
+
+                <a href="pages/gamedevprog.html" class="text-link">
+                    Development Log →
+                </a>
+            </div>
+
+
+            <div class="project-list">
+
+                <article class="project-item">
+                    <div class="project-icon">01</div>
+
+                    <div class="project-info">
+                        <h3>Pong</h3>
+                        <p>A recreation of the classic arcade game.</p>
+                    </div>
+
+                    <span class="status status-development">
+                        In Progress
+                    </span>
+                </article>
+
+
+                <article class="project-item">
+                    <div class="project-icon">02</div>
+
+                    <div class="project-info">
+                        <h3>Red Square</h3>
+                        <p>A small game experiment.</p>
+                    </div>
+
+                    <span class="status status-development">
+                        In Progress
+                    </span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+
+        <section class="about-banner">
+
+            <div>
+                <span class="eyebrow">A WORK IN PROGRESS</span>
+                <h2>Built one project at a time.</h2>
+
+                <p>
+                    Wayward House Games is an independent
+                    game development project. This website
+                    is where experiments become projects
+                    and projects become games.
+                </p>
+            </div>
+
+            <a href="pages/about.html" class="button button-primary">
+                Learn More
+            </a>
+
+        </section>
+
     </main>
+
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+
+    <footer class="site-footer">
+
+        <p>
+            &copy; <span id="currentYear"></span>
+            Wayward House Games
+        </p>
+
+        <p class="footer-note">
+            Made with curiosity, code, and probably too much coffee.
+        </p>
+
+    </footer>
+
 </body>
 </html>
