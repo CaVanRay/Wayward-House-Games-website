@@ -39,4 +39,24 @@ WaywardHouseGames/
 └── README.md
 ```
 
-## Guide
+## Directory Structure
+
+- index.html – Main landing page.
+
+- style.css – Global styles shared across the website.
+
+- script.js – Legacy or shared JavaScript functionality (eventually replaced by js/main.js).
+
+- assets/ – Images, logos, and other static media.
+
+- pages/ – Secondary website pages.
+
+- games/ – Individual game pages.
+
+- js/ – JavaScript source files.
+
+- main.js – Site-wide JavaScript functionality.
+
+- games/ – JavaScript dedicated to individual games.
+
+- README.md – Project overview and documentation.
