@@ -3,34 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Killing time - Wayward House Games</title>
+    <meta name="description" content="Follow game development projects and experiments at Wayward House Games.">
+    <title>Development | Wayward House Games</title>
+
     <link rel="stylesheet" href="../style.css">
     <script src="../script.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="site-title">
-            <h1>Wayward House Games</h1>
-        </div>
-        <div class="site-logo">
-            <img src="../assets/InitialLogo.jpg" alt="personal logo" class="logo-img">
-        </div>
-        <nav>
+
+    <header class="site-header">
+        <a href="../index.html" class="site-brand">
+            <span class="brand-logo">WH</span>
+            <span class="brand-text">
+                <span class="brand-name">Wayward House</span>
+                <span class="brand-subtitle">GAMES</span>
+            </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
             <a href="../index.html">Home</a>
             <a href="about.html">About</a>
-            <a href="killingtime.html">Killing Some Time</a>
+            <a href="killingtime.html">Games</a>
+            <a href="gamedevprog.html" aria-current="page">Development</a>
         </nav>
+
+        <button class="theme-toggle" id="themeToggle"
+                type="button" aria-label="Toggle light and dark theme"
+                aria-pressed="false">
+            ☀
+        </button>
     </header>
+
     <main>
-        <div class="center-content">
-            <button id="colorButton">Click here to do a thing</button>
-            <h1>Game Development Progress</h1>
+        <section class="hero">
+            <p class="section-label">Behind the scenes</p>
+            <h1>Under construction. Always.</h1>
             <p>
-              Currently the only games I'm working on are Pong & Red Square.<br>
-              I will update this page with more info and pics later.
+                A look at the projects, experiments, and ideas currently
+                taking shape at Wayward House Games.
             </p>
-            <a href="../index.html">Back to Home</a>
-        </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>Current projects</h2>
+                <p>A few things currently being worked on.</p>
+            </div>
+
+            <div class="project-list">
+                <div>
+                    <h3>Pong</h3>
+                    <span class="status-badge">In progress</span>
+                    <p>
+                        A recreation of the classic arcade game. A chance
+                        to experiment with game mechanics, input handling,
+                        and basic opponent behavior.
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Red Square</h3>
+                    <span class="status-badge">In progress</span>
+                    <p>
+                        A small game project exploring movement, interaction,
+                        and gameplay mechanics.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>Completed and playable</h2>
+                <p>Projects that have made it out of the workshop.</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="game-card">
+                    <h3>Snake</h3>
+                    <p>
+                        A classic arcade-style game and one of the first
+                        projects on the site.
+                    </p>
+                    <span class="status-badge">Playable</span>
+                    <a href="games/snake.html" class="button">Play Snake</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="section-heading">
+                <h2>Development philosophy</h2>
+            </div>
+
+            <p>
+                Every project is an opportunity to learn something new.
+                Some ideas will turn into finished games, some will change
+                direction, and some might never make it past the
+                experimental stage.
+            </p>
+
+            <p>
+                That's part of the process. The goal isn't just to finish
+                games; it's to keep building, improving, and trying things
+                that might not work the first time.
+            </p>
+        </section>
+
+        <section class="about-banner">
+            <h2>Want to see what comes out of it?</h2>
+            <p>
+                Check back as projects develop and new games find their way
+                out of the house.
+            </p>
+            <a href="killingtime.html" class="button">Browse the games</a>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="currentYear"></span> Wayward House Games</p>
+        <p>Making things a little differently.</p>
+    </footer>
+
 </body>
 </html>
